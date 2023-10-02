@@ -12,5 +12,5 @@ SOCIAL MEDIAS :
            [https://www.snapchat.com/add/vinutha_devgiri?share_id=wBNDPy66e_s&locale=en-GB](https://www.snapchat.com/add/vinutha_devgiri?share_id=wBND
          [https://instagram.com/vinuthadevgiri?igshid=OGQ5ZDc2ODk2ZA==](https://instagram.com/vinuthadevgiri?igshid=OGQ5ZDc2ODk2ZA==)Py66e_s&locale=en-GB) 
 
- MY SNAPS : 
+  
           
