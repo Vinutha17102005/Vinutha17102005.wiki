@@ -8,5 +8,5 @@ STUDEIS :
      * B.E 1st year
      * Branch : Biotechnology
      * KLE TECHNOLOGICAL UNIVERSITY HUBLI
-      
-          
+SOCIAL MEDIAS :      
+           [https://www.snapchat.com/add/vinutha_devgiri?share_id=wBNDPy66e_s&locale=en-GB](https://www.snapchat.com/add/vinutha_devgiri?share_id=wBNDPy66e_s&locale=en-GB) 
